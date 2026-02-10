@@ -1,0 +1,15 @@
+C:\Users\User_001\Desktop\работа\EshkaBooster-main\EshkaBooster\bin\Debug\HarshBooster.dll
+C:\Users\User_001\Desktop\работа\EshkaBooster-main\EshkaBooster\bin\Debug\HarshBooster.pdb
+C:\Users\User_001\Desktop\работа\EshkaBooster-main\EshkaBooster\bin\Debug\Facepunch.Console.dll
+C:\Users\User_001\Desktop\работа\EshkaBooster-main\EshkaBooster\bin\Debug\Facepunch.Steamworks.Win64.dll
+C:\Users\User_001\Desktop\работа\EshkaBooster-main\EshkaBooster\bin\Debug\Newtonsoft.Json.dll
+C:\Users\User_001\Desktop\работа\EshkaBooster-main\EshkaBooster\bin\Debug\Rust.Platform.Common.dll
+C:\Users\User_001\Desktop\работа\EshkaBooster-main\EshkaBooster\bin\Debug\Rust.Platform.Steam.dll
+C:\Users\User_001\Desktop\работа\EshkaBooster-main\EshkaBooster\bin\Debug\Rust.Workshop.dll
+C:\Users\User_001\Desktop\работа\EshkaBooster-main\EshkaBooster\bin\Debug\UnityEngine.UI.dll
+C:\Users\User_001\Desktop\работа\EshkaBooster-main\EshkaBooster\bin\Debug\XanderUI.dll
+C:\Users\User_001\Desktop\работа\EshkaBooster-main\EshkaBooster\obj\Debug\HarshBooster.csproj.AssemblyReference.cache
+C:\Users\User_001\Desktop\работа\EshkaBooster-main\EshkaBooster\obj\Debug\HarshBooster.csproj.CoreCompileInputs.cache
+C:\Users\User_001\Desktop\работа\EshkaBooster-main\EshkaBooster\obj\Debug\HarshBoo.D004A843.Up2Date
+C:\Users\User_001\Desktop\работа\EshkaBooster-main\EshkaBooster\obj\Debug\HarshBooster.dll
+C:\Users\User_001\Desktop\работа\EshkaBooster-main\EshkaBooster\obj\Debug\HarshBooster.pdb

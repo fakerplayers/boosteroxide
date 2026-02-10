@@ -1,0 +1,13 @@
+C:\Users\User_001\Desktop\EshkaBooster-main\EshkaBooster\bin\Release\EshkaBooster.dll
+C:\Users\User_001\Desktop\EshkaBooster-main\EshkaBooster\bin\Release\EshkaBooster.pdb
+C:\Users\User_001\Desktop\EshkaBooster-main\EshkaBooster\bin\Release\Facepunch.Steamworks.Win64.dll
+C:\Users\User_001\Desktop\EshkaBooster-main\EshkaBooster\bin\Release\Newtonsoft.Json.dll
+C:\Users\User_001\Desktop\EshkaBooster-main\EshkaBooster\bin\Release\Rust.Platform.Common.dll
+C:\Users\User_001\Desktop\EshkaBooster-main\EshkaBooster\bin\Release\Rust.Platform.Steam.dll
+C:\Users\User_001\Desktop\EshkaBooster-main\EshkaBooster\bin\Release\Rust.Workshop.dll
+C:\Users\User_001\Desktop\EshkaBooster-main\EshkaBooster\bin\Release\UnityEngine.UI.dll
+C:\Users\User_001\Desktop\EshkaBooster-main\EshkaBooster\obj\Release\EshkaBooster.csproj.AssemblyReference.cache
+C:\Users\User_001\Desktop\EshkaBooster-main\EshkaBooster\obj\Release\EshkaBooster.csproj.CoreCompileInputs.cache
+C:\Users\User_001\Desktop\EshkaBooster-main\EshkaBooster\obj\Release\EshkaBoo.DC88412B.Up2Date
+C:\Users\User_001\Desktop\EshkaBooster-main\EshkaBooster\obj\Release\EshkaBooster.dll
+C:\Users\User_001\Desktop\EshkaBooster-main\EshkaBooster\obj\Release\EshkaBooster.pdb
