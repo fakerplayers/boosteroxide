@@ -3,16 +3,8 @@
   "WorkspaceRootPath": "C:\\Users\\SystemX\\Desktop\\boster\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{9333BD5F-3D16-485A-98C3-B9BA2BDF3489}|EshkaBooster\\FineBooster.csproj|C:\\Users\\SystemX\\Desktop\\boster\\eshkabooster\\manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{9333BD5F-3D16-485A-98C3-B9BA2BDF3489}|EshkaBooster\\FineBooster.csproj|c:\\users\\systemx\\desktop\\boster\\eshkabooster\\manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9333BD5F-3D16-485A-98C3-B9BA2BDF3489}|EshkaBooster\\FineBooster.csproj|solutionrelative:eshkabooster\\manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9333BD5F-3D16-485A-98C3-B9BA2BDF3489}|EshkaBooster\\FineBooster.csproj|c:\\users\\systemx\\desktop\\boster\\eshkabooster\\patches\\servers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9333BD5F-3D16-485A-98C3-B9BA2BDF3489}|EshkaBooster\\FineBooster.csproj|solutionrelative:eshkabooster\\patches\\servers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9333BD5F-3D16-485A-98C3-B9BA2BDF3489}|EshkaBooster\\FineBooster.csproj|C:\\Users\\SystemX\\Desktop\\boster\\eshkabooster\\eshkaplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9333BD5F-3D16-485A-98C3-B9BA2BDF3489}|EshkaBooster\\FineBooster.csproj|solutionrelative:eshkabooster\\eshkaplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{9333BD5F-3D16-485A-98C3-B9BA2BDF3489}|EshkaBooster\\FineBooster.csproj|C:\\Users\\SystemX\\Desktop\\boster\\eshkabooster\\utils\\ui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -21,6 +13,14 @@
     {
       "AbsoluteMoniker": "D:0:0:{9333BD5F-3D16-485A-98C3-B9BA2BDF3489}|EshkaBooster\\FineBooster.csproj|C:\\Users\\SystemX\\Desktop\\boster\\eshkabooster\\utils\\render.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9333BD5F-3D16-485A-98C3-B9BA2BDF3489}|EshkaBooster\\FineBooster.csproj|solutionrelative:eshkabooster\\utils\\render.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9333BD5F-3D16-485A-98C3-B9BA2BDF3489}|EshkaBooster\\FineBooster.csproj|C:\\Users\\SystemX\\Desktop\\boster\\eshkabooster\\patches\\servers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9333BD5F-3D16-485A-98C3-B9BA2BDF3489}|EshkaBooster\\FineBooster.csproj|solutionrelative:eshkabooster\\patches\\servers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9333BD5F-3D16-485A-98C3-B9BA2BDF3489}|EshkaBooster\\FineBooster.csproj|C:\\Users\\SystemX\\Desktop\\boster\\eshkabooster\\eshkaplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9333BD5F-3D16-485A-98C3-B9BA2BDF3489}|EshkaBooster\\FineBooster.csproj|solutionrelative:eshkabooster\\eshkaplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -38,7 +38,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "servers.cs",
               "DocumentMoniker": "C:\\Users\\SystemX\\Desktop\\boster\\EshkaBooster\\Patches\\servers.cs",
               "RelativeDocumentMoniker": "EshkaBooster\\Patches\\servers.cs",
@@ -46,8 +46,7 @@
               "RelativeToolTip": "EshkaBooster\\Patches\\servers.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-10T13:33:58.956Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-10T13:33:58.956Z"
             },
             {
               "$type": "Document",
@@ -57,14 +56,14 @@
               "RelativeDocumentMoniker": "EshkaBooster\\Manager.cs",
               "ToolTip": "C:\\Users\\SystemX\\Desktop\\boster\\EshkaBooster\\Manager.cs",
               "RelativeToolTip": "EshkaBooster\\Manager.cs",
-              "ViewState": "AgIAAMAAAAAAAAAAAAAlwNUAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAACcBAAAAAAAAAAAtwEABAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-10T13:33:58.964Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 2,
               "Title": "Render.cs",
               "DocumentMoniker": "C:\\Users\\SystemX\\Desktop\\boster\\EshkaBooster\\Utils\\Render.cs",
               "RelativeDocumentMoniker": "EshkaBooster\\Utils\\Render.cs",
@@ -72,23 +71,25 @@
               "RelativeToolTip": "EshkaBooster\\Utils\\Render.cs",
               "ViewState": "AgIAADsAAAAAAAAAAAAuwCoAAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-10T13:33:58.965Z"
+              "WhenOpened": "2026-02-10T13:33:58.965Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 1,
               "Title": "UI.cs",
               "DocumentMoniker": "C:\\Users\\SystemX\\Desktop\\boster\\EshkaBooster\\Utils\\UI.cs",
               "RelativeDocumentMoniker": "EshkaBooster\\Utils\\UI.cs",
               "ToolTip": "C:\\Users\\SystemX\\Desktop\\boster\\EshkaBooster\\Utils\\UI.cs",
               "RelativeToolTip": "EshkaBooster\\Utils\\UI.cs",
-              "ViewState": "AgIAABwAAAAAAAAAAAAiwDcAAABwAAAAAAAAAA==",
+              "ViewState": "AgIAAKgAAAAAAAAAAAAmwMkAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-10T13:33:58.966Z"
+              "WhenOpened": "2026-02-10T13:33:58.966Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "EshkaPlugin.cs",
               "DocumentMoniker": "C:\\Users\\SystemX\\Desktop\\boster\\EshkaBooster\\EshkaPlugin.cs",
               "RelativeDocumentMoniker": "EshkaBooster\\EshkaPlugin.cs",

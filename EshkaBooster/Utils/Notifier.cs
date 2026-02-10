@@ -19,6 +19,12 @@ namespace EshkaBooster.Utils
 
         public static void Add(string text, float timeout = 3f)
         {
+            // Ограничение максимум 1 уведомление
+            if (Notifier.Notifies.Count >= 1)
+            {
+                return;
+            }
+            
             List<Notifier.INotify> notifies = Notifier.Notifies;
             Notifier.INotify notify = new Notifier.INotify()
             {
@@ -26,13 +32,19 @@ namespace EshkaBooster.Utils
                 subtitle = String.Empty,
                 timeout = timeout,
                 createdIn = Time.realtimeSinceStartup,
-                position = new Vector2(-350f, 0f)
+                position = new Vector2(Screen.width + 350f, 0f) // Начинаем справа за экраном
             };
             notifies.Add(notify);
         }
 
         public static void Add(string text, string subtitle, float timeout = 3f)
         {
+            // Ограничение максимум 1 уведомление
+            if (Notifier.Notifies.Count >= 1)
+            {
+                return;
+            }
+            
             List<Notifier.INotify> notifies = Notifier.Notifies;
             Notifier.INotify notify = new Notifier.INotify()
             {
@@ -40,7 +52,7 @@ namespace EshkaBooster.Utils
                 subtitle = subtitle,
                 timeout = timeout,
                 createdIn = Time.realtimeSinceStartup,
-                position = new Vector2(-350f, 0f)
+                position = new Vector2(Screen.width + 350f, 0f) // Начинаем справа за экраном
             };
             notifies.Add(notify);
         }
@@ -55,14 +67,18 @@ namespace EshkaBooster.Utils
                     Notifier.INotify item = Notifier.Notifies[i];
                     bool length = item.subtitle.Length > 0;
                     float single1 = Time.realtimeSinceStartup - item.createdIn;
+                    float targetX = Screen.width - 320f; // Позиция справа (320 = ширина уведомления + отступ)
+                    
                     if (single1 < item.timeout)
                     {
-                        item.position = Vector2.Lerp(item.position, new Vector2(20f, 0f), Time.deltaTime * item.timeout);
+                        // Плавно выезжаем справа
+                        item.position = Vector2.Lerp(item.position, new Vector2(targetX, 0f), Time.deltaTime * item.timeout);
                     }
                     else if (single1 > item.timeout * 2f)
                     {
-                        item.position = Vector2.Lerp(item.position, new Vector2(-350f, 0f), Time.deltaTime * item.timeout);
-                        if (item.position.x >= -300f)
+                        // Плавно уезжаем вправо за экран
+                        item.position = Vector2.Lerp(item.position, new Vector2(Screen.width + 350f, 0f), Time.deltaTime * item.timeout);
+                        if (item.position.x <= Screen.width + 300f)
                         {
                             goto Label1;
                         }
